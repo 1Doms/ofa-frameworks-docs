@@ -1,0 +1,89 @@
+# OFA Frameworks documentation site, built with Zensical (https://zensical.org).
+# Generated: copied from the private OFA Frameworks repository by its publishing script, which fills `nav`
+# from the SUMMARY.md files. Never edit it in the public repository: the next publish overwrites it.
+
+[project]
+site_name = "OFA Frameworks Docs"
+site_url = "https://1doms.github.io/ofa-frameworks-docs/"
+site_description = "Documentation of the OFA Frameworks plugins for Unreal Engine."
+site_author = "OFA Frameworks"
+copyright = "&copy; 2026 OFA Frameworks"
+docs_dir = "docs"
+site_dir = "site"
+extra_css = ["assets/stylesheets/ofa.css"]
+nav = [
+  { "Home" = [
+    { "ECOSYSTEM" = [
+      { "1.1: Welcome to OFA Frameworks" = "README.md" },
+      { "1.2: Core Design Principles" = "ecosystem/1.2-core-design-principles.md" },
+    ] },
+  ] },
+  { "OFA Target System" = [
+    { "GETTING STARTED" = [
+      { "1.1: Core Concepts & How It Works" = "ofa-target-system/README.md" },
+      { "1.2: 5-Minute Quickstart" = "ofa-target-system/getting-started/1.2-5-minute-quickstart.md" },
+    ] },
+    { "DESIGNER GUIDE (NO-CODE)" = [
+      { "2.1: Target Profile (UOFATargetProfile)" = "ofa-target-system/designer-guide-no-code/2.1-target-profile-uofatargetprofile.md" },
+      { "2.2: Level Design & Per-Instance Overrides (TargetSlot)" = "ofa-target-system/designer-guide-no-code/2.2-level-design-and-per-instance-overrides-targetslot.md" },
+      { "2.3: Sensor Detection & Scoring Balance" = "ofa-target-system/designer-guide-no-code/2.3-sensor-shapes-and-scoring-balance.md" },
+      { "2.4: Project Settings & Visual Debugging" = "ofa-target-system/designer-guide-no-code/2.4-project-settings-and-visual-debugging.md" },
+      { "2.5: Profile Archetypes (Recipes)" = "ofa-target-system/designer-guide-no-code/2.5-profile-archetypes.md" },
+    ] },
+    { "BLUEPRINT & UI GUIDE" = [
+      { "3.1: Camera Lock-On & Target Switching" = "ofa-target-system/blueprint-and-ui-guide/3.1-camera-lock-on-and-target-switching.md" },
+      { "3.2: Events & Runtime Visual Control" = "ofa-target-system/blueprint-and-ui-guide/3.2-events-and-runtime-visual-control.md" },
+      { "3.3: 3D Widgets (UMG) & Outlines" = "ofa-target-system/blueprint-and-ui-guide/3.3-3d-widgets-umg-and-sub-mesh-outlines.md" },
+    ] },
+    { "C++ & ARCHITECTURE GUIDE" = [
+      { "4.1: Internal Architecture & Performance" = "ofa-target-system/c++-and-architecture-guide/4.1-internal-architecture-and-performance.md" },
+      { "4.2: Custom Evaluation Hooks (C++)" = "ofa-target-system/c++-and-architecture-guide/4.2-custom-evaluation-hooks-c++.md" },
+      { "4.3: Complete C++ & Blueprint API Reference" = "ofa-target-system/c++-and-architecture-guide/4.3-complete-c++-and-blueprint-api-reference.md" },
+      { "4.4: Design Choices (FAQ)" = "ofa-target-system/c++-and-architecture-guide/4.4-design-choices-faq.md" },
+    ] },
+    { "MULTIPLAYER & NETWORKING" = [
+      { "5.1: Multiplayer Architecture & Network Roles" = "ofa-target-system/multiplayer-and-networking/5.1-multiplayer-architecture-and-network-roles.md" },
+      { "5.2: Blueprint Multiplayer Workflow & Server Validation" = "ofa-target-system/multiplayer-and-networking/5.2-blueprint-multiplayer-workflow-and-server-validation.md" },
+    ] },
+    { "SUPPORT & TROUBLESHOOTING" = [
+      { "Troubleshooting & FAQ" = "ofa-target-system/support-and-troubleshooting/troubleshooting-and-faq.md" },
+    ] },
+  ] },
+]
+
+[project.theme]
+custom_dir = "overrides"
+language = "en"
+favicon = "assets/images/favicon.ico"
+font.text = "Inter"
+font.code = "JetBrains Mono"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+# Dark first (default), light second; colors in assets/stylesheets/ofa.css.
+[[project.theme.palette]]
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[project.extra]
+social = [
+  { icon = "fontawesome/brands/discord", link = "https://discord.gg/WcTRpQ5yvz", name = "Support on Discord" },
+]

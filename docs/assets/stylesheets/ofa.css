@@ -1,0 +1,108 @@
+/* OFA Frameworks theme for the Zensical "modern" variant.
+   Colors, fonts and logo follow the OFA brand charter (v1.1): Night, Star, Power, Paper, Ink; Inter for text.
+   Power (red) marks only where the reader is and where a link leads: active page, active tab, link underline.
+   It is never the color of text blocks or backgrounds. */
+
+:root {
+  --ofa-night: #0B0E1A;
+  --ofa-star: #E9EAF0;
+  --ofa-power: #E5262B;
+  --ofa-paper: #F6F5F2;
+  --ofa-ink: #111111;
+}
+
+/* Light scheme: Ink on Paper. */
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #F6F5F2;
+  --md-default-bg-color--light: #F6F5F2B3;
+  --md-default-bg-color--lighter: #F6F5F24D;
+  --md-default-bg-color--lightest: #F6F5F21F;
+  --md-default-fg-color: #111111;
+  --md-default-fg-color--light: #5A6072;
+  --md-default-fg-color--lighter: #11111152;
+  --md-default-fg-color--lightest: #1111110D;
+  --md-code-bg-color: #E9EAF0;
+  --md-code-fg-color: #111111;
+}
+
+/* Dark scheme: Star on Night. */
+[data-md-color-scheme="slate"] {
+  --md-hue: 229deg;
+  --md-default-bg-color: #0B0E1A;
+  --md-default-bg-color--light: #0B0E1AB3;
+  --md-default-bg-color--lighter: #0B0E1A4D;
+  --md-default-bg-color--lightest: #0B0E1A1F;
+  --md-default-fg-color: #E9EAF0;
+  --md-default-fg-color--light: #9AA0B4;
+  --md-default-fg-color--lighter: #E9EAF052;
+  --md-default-fg-color--lightest: #E9EAF01F;
+  --md-code-bg-color: #151A2B;
+  --md-code-fg-color: #E9EAF0;
+}
+
+/* Both schemes. Links keep the text color; hover only strengthens it. */
+[data-md-color-scheme] {
+  --md-primary-fg-color: var(--ofa-power);
+  --md-primary-fg-color--light: var(--ofa-power);
+  --md-primary-fg-color--dark: var(--ofa-power);
+  --md-primary-bg-color: var(--ofa-star);
+  --md-primary-bg-color--light: #E9EAF0B3;
+  --md-accent-fg-color: var(--md-default-fg-color);
+  --md-accent-fg-color--transparent: var(--md-default-fg-color--lightest);
+  --md-accent-bg-color: var(--md-default-bg-color);
+  --md-accent-bg-color--light: var(--md-default-bg-color--light);
+  --md-typeset-a-color: var(--md-default-fg-color);
+  --md-mermaid-node-bg-color: var(--md-code-bg-color);
+  --md-mermaid-node-fg-color: var(--md-default-fg-color);
+  --md-mermaid-edge-color: var(--md-default-fg-color--light);
+  --md-mermaid-label-bg-color: var(--md-default-bg-color);
+  --md-mermaid-label-fg-color: var(--md-default-fg-color);
+}
+
+.md-typeset a:not(.headerlink):not(.md-button) {
+  text-decoration: underline;
+  text-decoration-color: var(--ofa-power);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+.md-typeset a:not(.headerlink):not(.md-button):hover {
+  text-decoration-thickness: 0.16em;
+}
+
+/* Where the reader is: a red line beside the active page, under the active tab. */
+.md-sidebar--primary .md-nav__link--active {
+  box-shadow: inset 0.1rem 0 0 var(--ofa-power);
+}
+
+.md-tabs__item--active {
+  border-bottom: 0.1rem solid var(--ofa-power);
+}
+
+/* Header: the horizontal logo already says the name, so the site name is hidden (the page title still shows on
+   scroll). */
+.md-logo img.ofa-logo {
+  width: auto;
+  height: 1.4rem;
+}
+
+[data-md-color-scheme="default"] .md-logo img.ofa-logo--dark,
+[data-md-color-scheme="slate"] .md-logo img.ofa-logo--light {
+  display: none;
+}
+
+.md-header__title .md-header__topic:first-child {
+  visibility: hidden;
+}
+
+/* Wider page, for the API tables. */
+.md-grid {
+  max-width: 80rem;
+}
+
+/* Straight corners, like the 45° cuts of the lettering. */
+*,
+*::before,
+*::after {
+  border-radius: 0 !important;
+}

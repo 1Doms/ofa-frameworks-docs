@@ -13,7 +13,7 @@ The plugin separates perception into two lightweight Scene Components:
 flowchart TD
     Player["<b>PLAYER: UOFATargetSensorComponent</b>"]
     Registry["<b>Active Registry (TargetRegistry)</b><br/>Sensor Tick wakes up automatically!"]
-    Check{"<b>2. Geometric Check (CanBeDetected)</b><br/>Range + View Cone (Dot) + Line of Sight"}
+    Check{"<b>2. Geometric Check (CanBeDetected)</b><br/>Range + View Cone (Dot) + Line of Sight<br/>(no line of sight needed within the through-wall range)"}
     Ignored["<b>State: IGNORED</b><br/>Visuals hidden"]
     Detected["<b>State: DETECTED</b><br/>Valid candidate"]
     Targeted["<b>State: TARGETED</b><br/>Primary Focus"]
@@ -29,6 +29,6 @@ flowchart TD
 
 Every `UOFATargetComponent` transitions between three states, set by the sensors that see it. The state is stored once per target, not per sensor: with several sensors (split-screen), the last one to change it wins.
 
-* `Ignored`: The target is outside the sensor volume, beyond its maximum range, outside the required view angle, blocked by a wall, or deactivated.
+* `Ignored`: The target is closer than its minimum range, beyond its maximum range, outside the required view angle, hidden by a wall (beyond its through-wall range, [`WallDetectionRangeRatio`](designer-guide-no-code/2.1-target-profile-uofatargetprofile.md#1-detection-rules-fofatargetdetectionsettings)), or deactivated.
 * `Detected`: The target is physically perceivable (`CanBeDetected` is true), but either another target currently has a higher score or `CanBeAccepted` returned false. With `bTargetOnly` enabled on the sensor, these targets stay `Ignored` instead.
 * `Targeted`: The target is the sensor's primary active focus (`CurrentTarget`), either because it won the automatic score evaluation (`BestTarget`) or because the camera is locked onto it (`LockedTarget`).

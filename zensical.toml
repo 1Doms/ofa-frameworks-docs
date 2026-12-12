@@ -60,7 +60,6 @@ font.code = "JetBrains Mono"
 features = [
   "content.code.copy",
   "navigation.footer",
-  "navigation.sections",
   "navigation.tabs",
   "navigation.top",
   "navigation.tracking",

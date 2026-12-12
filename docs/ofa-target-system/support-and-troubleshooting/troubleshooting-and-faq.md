@@ -14,7 +14,7 @@
 **3. Why does my 3D Widget not appear when the target is `Targeted`?**
 
 * Ensure the target's profile (or its `ModifiersOverride`) contains a widget modifier, and that this modifier is enabled (`bEnabled`, or not turned off with `SetModifierEnabled`).
-* Verify that the widget modifier calls `SetWidgetClass` with a valid class and relays `NotifyTargetStateChanged`, and that the widget shows itself with `Set Visibility` on Self (not a `Visibility` binding): the widget component stays hidden while the widget is `Collapsed` or `Hidden`. See Page 3.3.
+* Verify that the widget modifier calls `SetWidgetClass` with a valid class and relays `NotifyTargetStateChanged`, and that the widget shows itself with `Set Visibility` on Self (not a `Visibility` binding): the widget component stays hidden while the widget is `Collapsed` or `Hidden`. See [Page 3.3](../blueprint-and-ui-guide/3.3-3d-widgets-umg-and-sub-mesh-outlines.md#1-implementing-iofatargetwidgetinterface-in-umg).
 * A target shows one widget: if the profile holds two widget modifiers, the last one to call `SetWidgetClass` wins.
 
 **4. Why is my target not outlined?**
@@ -28,7 +28,7 @@
 
 **6. Why does `SendCurrentTargetToServer` log an error?**
 
-* Enable **Component Replicates** on the sensor component. See Page 5.2.
+* Enable **Component Replicates** on the sensor component. See [Page 5.2](../multiplayer-and-networking/5.2-blueprint-multiplayer-workflow-and-server-validation.md#option-a-built-in-rpc-sendcurrenttargettoserver).
 
 **7. Why do I see `PROFILING WITH AI LOGGING ON!` in red when running `stat OFATarget`?**
 

@@ -2,8 +2,6 @@
 
 OFA Target System provides a complete spatial perception and camera lock-on pipeline for Unreal Engine. It allows a locally controlled player to detect nearby actors, evaluate the best candidate in real time using customizable scoring weights, and smoothly lock the camera onto a target.
 
-<video src="images/target-system-demo.mp4" autoplay loop muted playsinline controls width="100%" aria-label="In play: the player walks toward a target, which is detected and highlighted"></video>
-
 #### Two Decoupled Components
 
 The plugin separates perception into two lightweight Scene Components:

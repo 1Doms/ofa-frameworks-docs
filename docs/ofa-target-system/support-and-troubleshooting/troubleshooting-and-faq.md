@@ -2,7 +2,7 @@
 
 **1. Why is my target never detected when I walk up to it?**
 
-* Check the Profile Slot: Ensure a valid `UOFATargetProfile` Data Asset is assigned to `TargetSlot.Profile` on the target's `UOFATargetComponent`. If missing, the component prints a red error naming the actor on screen and in the Output Log (development builds, even with debug off), then refuses to activate unless `DefaultTargetProfile` is set in Project Settings > OFA Target System.
+* Check the Profile Slot: Ensure a valid `UOFATargetProfile` Data Asset is assigned to `TargetSlot.Profile` on the target's `UOFATargetComponent`. If missing, the component uses `DefaultTargetProfile` (Project Settings > OFA Target System); without one, it prints a red error naming the actor on screen and in the Output Log (development builds, even with debug off) and refuses to activate.
 * Check the Target Range: A target is registered only within its `MaxDetectionRange` (times `LockRangeMultiplier` if locking is allowed), measured between the sensor component and the target component. Detection runs every `ScanInterval` seconds (Project Settings > OFA Target System, default `0.1`), so registration can lag by up to that delay.
 * Check Local Control: The sensor only works on a locally controlled player. A sensor on an AI-controlled pawn or on a remote player's copy stays dormant.
 

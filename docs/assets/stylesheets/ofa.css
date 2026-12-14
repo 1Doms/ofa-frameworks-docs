@@ -100,6 +100,90 @@
   max-width: 80rem;
 }
 
+/* Step summary at the top of a guide page: one box per step, left to right (top to bottom on phones), each a link
+   to its heading. Markup: <nav class="ofa-steps" aria-label="…"><a href="#heading-id"><b>Title</b>detail</a>…</nav>;
+   an optional step adds class="ofa-steps__optional" (dashed border). Only the title carries the red link underline. */
+.md-typeset .ofa-steps {
+  display: flex;
+  gap: 1.6rem;
+  margin: 1.2em 0 1.6em;
+}
+
+.md-typeset .ofa-steps a {
+  position: relative;
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.3em;
+  padding: 0.7em 0.6em;
+  border: 0.05rem solid var(--md-default-fg-color--lighter);
+  background-color: var(--md-code-bg-color);
+  color: var(--md-default-fg-color--light);
+  font-size: 0.7rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* Same selector as the site-wide link underline, scoped, so that it wins. */
+.md-typeset .ofa-steps a:not(.headerlink):not(.md-button) {
+  text-decoration: none;
+}
+
+.md-typeset .ofa-steps a b {
+  color: var(--md-default-fg-color);
+  font-size: 0.75rem;
+  text-decoration: underline;
+  text-decoration-color: var(--ofa-power);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+.md-typeset .ofa-steps a:hover,
+.md-typeset .ofa-steps a:focus-visible {
+  border-color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .ofa-steps a:hover b,
+.md-typeset .ofa-steps a:focus-visible b {
+  text-decoration-thickness: 0.16em;
+}
+
+.md-typeset .ofa-steps .ofa-steps__optional {
+  border-style: dashed;
+}
+
+/* Arrow from the previous step, in the gap; hidden from screen readers. */
+.md-typeset .ofa-steps a + a::before {
+  content: "→";
+  content: "→" / "";
+  position: absolute;
+  top: 50%;
+  left: -1.6rem;
+  width: 1.6rem;
+  transform: translateY(-50%);
+  color: var(--md-default-fg-color--light);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+@media screen and (max-width: 44.984375em) {
+  .md-typeset .ofa-steps {
+    flex-direction: column;
+  }
+
+  .md-typeset .ofa-steps a + a::before {
+    content: "↓";
+    content: "↓" / "";
+    top: -1.6rem;
+    left: 50%;
+    width: auto;
+    height: 1.6rem;
+    line-height: 1.6rem;
+    transform: translateX(-50%);
+  }
+}
+
 /* Straight corners, like the 45° cuts of the lettering. */
 *,
 *::before,

@@ -49,6 +49,29 @@ nav = [
       { "Troubleshooting & FAQ" = "ofa-target-system/support-and-troubleshooting/troubleshooting-and-faq.md" },
     ] },
   ] },
+  { "OFA Modular Building Toolkit" = [
+    { "GETTING STARTED" = [
+      { "1.1: Core Concepts & How It Works" = "ofa-modular-building-toolkit/README.md" },
+      { "1.2: 5-Minute Quickstart" = "ofa-modular-building-toolkit/getting-started/1.2-5-minute-quickstart.md" },
+    ] },
+    { "DESIGNER GUIDE (NO-CODE)" = [
+      { "2.1: Building Settings (AOFAModularBuilding)" = "ofa-modular-building-toolkit/designer-guide/2.1-building-settings.md" },
+      { "2.2: The Kit & Your Meshes (UOFAModularBuildingKit)" = "ofa-modular-building-toolkit/designer-guide/2.2-the-kit-and-your-meshes.md" },
+      { "2.3: Spline Points, Curves & Single Walls" = "ofa-modular-building-toolkit/designer-guide/2.3-spline-points-and-curves.md" },
+      { "2.4: Doors, Windows & Ladders (Cutter)" = "ofa-modular-building-toolkit/designer-guide/2.4-doors-windows-and-ladders.md" },
+      { "2.5: Recipes" = "ofa-modular-building-toolkit/designer-guide/2.5-recipes.md" },
+    ] },
+    { "BLUEPRINT & C++ GUIDE" = [
+      { "3.1: Change a Building in Game" = "ofa-modular-building-toolkit/blueprint-and-c++-guide/3.1-change-a-building-in-game.md" },
+    ] },
+    { "REFERENCE" = [
+      { "4.1: API Reference" = "ofa-modular-building-toolkit/reference/4.1-api-reference.md" },
+      { "4.2: Performance & Limits" = "ofa-modular-building-toolkit/reference/4.2-performance-and-limits.md" },
+    ] },
+    { "SUPPORT & TROUBLESHOOTING" = [
+      { "Troubleshooting & FAQ" = "ofa-modular-building-toolkit/support-and-troubleshooting/troubleshooting-and-faq.md" },
+    ] },
+  ] },
 ]
 
 [project.theme]

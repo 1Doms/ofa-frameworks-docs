@@ -41,10 +41,10 @@ A straight segment uses instances of your meshes. A curved segment bends the sam
 
 #### What You Need
 
-* Unreal Engine 5.6, 5.7 or 5.8, on Windows. No other plugin.
-* Modular meshes, yours or from Fab. If their pivots differ, the kit can correct them. See [2.2: The Kit & Your Meshes](designer-guide/2.2-the-kit-and-your-meshes.md).
+* Unreal Engine 5.7, 5.8 or 5.9, on Windows. No other plugin.
+* Modular meshes, yours or from Fab. Walls, pillars and tiles are placed by their box, wherever their pivot is, and the kit can correct a mesh. See [2.2: The Kit & Your Meshes](designer-guide/2.2-the-kit-and-your-meshes.md).
 
-The plugin comes with an example kit: 25 meshes, 3 kits, 6 Blueprints and a demo level.
+The plugin comes with an example kit made of plain blocks with the engine's grid: 20 meshes, 3 kits, 6 Blueprints and a demo level. Replace them with your own meshes.
 
 #### Good to Know Before You Start
 

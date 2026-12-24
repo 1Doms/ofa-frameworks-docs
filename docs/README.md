@@ -33,7 +33,7 @@ Release order: OFA Target System first, then OFA Directional Sprite System, OFA 
 | **Plugin** | **Primary Role** | **Availability** | **License** | **Fab Link** | **Versions** | **Dependency** |
 | --- | --- | --- | --- | --- | --- | --- |
 | [OFA Target System](ofa-target-system/README.md) | Spatial detection, priority scoring, and camera lock-on | Q4 2026 | **Freemium** | | 5.8 | None |
-| OFA Directional Sprite System | 2D sprite characters in 3D worlds that face the camera and switch views (front, side, back) | TBA | Premium | | 5.8 | None |
+| [OFA Directional Sprite System](ofa-directional-sprite-system/README.md) | 2D sprite characters in 3D worlds that face the camera and switch views (front, side, back) | TBA | Premium | | 5.8 – 5.9 | None |
 | OFA Interaction System | Contextual interactions driven by target perception | TBA | **Freemium** | | 5.8 | None (includes the OFA Target System module: do not install both) |
 | OFA Quest System | Quests and objectives | TBA | Premium | | 5.8 | None |
 | [OFA Modular Building Toolkit](ofa-modular-building-toolkit/README.md) | Editor tool: walls, floors and ceilings along a spline, opened automatically around doors | TBA | Premium | | 5.7 – 5.9 | None |

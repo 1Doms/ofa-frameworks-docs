@@ -49,6 +49,28 @@ nav = [
       { "Troubleshooting & FAQ" = "ofa-target-system/support-and-troubleshooting/troubleshooting-and-faq.md" },
     ] },
   ] },
+  { "OFA Directional Sprite System" = [
+    { "GETTING STARTED" = [
+      { "1.1: Core Concepts & How It Works" = "ofa-directional-sprite-system/README.md" },
+      { "1.2: 5-Minute Quickstart" = "ofa-directional-sprite-system/getting-started/1.2-5-minute-quickstart.md" },
+    ] },
+    { "DESIGNER GUIDE (NO-CODE)" = [
+      { "2.1: Sprite Data (UOFADirectionalSpriteData)" = "ofa-directional-sprite-system/designer-guide/2.1-sprite-data.md" },
+      { "2.2: Import a Sheet & Preview" = "ofa-directional-sprite-system/designer-guide/2.2-import-a-sheet.md" },
+      { "2.3: Camera Above or Below" = "ofa-directional-sprite-system/designer-guide/2.3-camera-above-or-below.md" },
+      { "2.4: Shadows" = "ofa-directional-sprite-system/designer-guide/2.4-shadows.md" },
+    ] },
+    { "BLUEPRINT & STATETREE GUIDE" = [
+      { "3.1: States, Actions & Events in Blueprint" = "ofa-directional-sprite-system/blueprint-and-statetree-guide/3.1-states-actions-and-events.md" },
+      { "3.2: Drive a Character with a StateTree" = "ofa-directional-sprite-system/blueprint-and-statetree-guide/3.2-statetree.md" },
+    ] },
+    { "REFERENCE" = [
+      { "4.1: Component Reference" = "ofa-directional-sprite-system/reference/4.1-component-reference.md" },
+    ] },
+    { "SUPPORT & TROUBLESHOOTING" = [
+      { "Troubleshooting & FAQ" = "ofa-directional-sprite-system/support-and-troubleshooting/troubleshooting-and-faq.md" },
+    ] },
+  ] },
   { "OFA Modular Building Toolkit" = [
     { "GETTING STARTED" = [
       { "1.1: Core Concepts & How It Works" = "ofa-modular-building-toolkit/README.md" },

@@ -12,13 +12,13 @@ Look first at the Output Log, category `LogOFAModularBuilding`: ignored meshes a
 
 **2. Why do my walls overlap, leave gaps, or stand beside the spline?**
 
-* The pivot of the mesh is not where the kit expects it. Set Fit to `Bounds` on this entry.
-* If a part of the mesh sticks out of the module, set the real length in Size. See [2.2](../designer-guide/2.2-the-kit-and-your-meshes.md#correct-a-mesh-in-the-kit).
+* Check that Fit is `Bounds` on this entry: with `Pivot`, the pivot of the mesh has to be at one precise place.
+* If a part of the mesh sticks out of the module, set the real length in Size and Fit to `Pivot`. See [2.2](../designer-guide/2.2-the-kit-and-your-meshes.md#correct-a-mesh-in-the-kit).
 
 **3. Why do I see the back of the walls?**
 
-* With one face, choose the other value of `WallSides`: `Inside` or `Outside`.
-* With two faces, use `bFlipSides`.
+* With `Inside` or `Outside`, choose the other one: the wall also moves to the other side of the spline.
+* With `TwoSides` or `Centered`, use `bFlipSides`.
 * If only one mesh is wrong, set the Z of its Rotation to `180` in the kit.
 
 **4. Why do I get a pillar instead of my corner?**

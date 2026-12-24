@@ -51,4 +51,6 @@
 
 **11. How many characters can I have?**
 
-* Each sprite is one flipbook component that ticks. For hundreds of characters on screen, measure in your own project with `stat game` and Unreal Insights.
+* The sprites are cheap. All of them on screen, with a camera that turns around them, they add this to the game thread of each frame: 0.3 ms for 50, 1.4 ms for 200, 2.8 ms for 500 (Ryzen 7 9700X, game run from the editor, Unreal 5.8).
+* The characters that carry them cost more. 200 Unreal Characters that walk around take about 15 ms, and their movement is the largest part. For a big crowd, put the sprite on a simple actor that you move yourself.
+* `L_OFASpriteCrowd` (`Content/Demo/Maps`) has 50 characters that walk on their own. Measure in your own project with `stat unit` and Unreal Insights.

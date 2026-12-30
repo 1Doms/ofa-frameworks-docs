@@ -6,7 +6,7 @@ OFA Target System provides a complete spatial perception and camera lock-on pipe
 
 The plugin separates perception into two lightweight Scene Components:
 
-1. The Sensor (`UOFATargetSensorComponent`): Attached to your Player Character or Camera, it detects the targets within range for locally controlled player pawns (through `UOFATargetSubsystem`, at a fixed interval), evaluates them, computes priority scores, and drives camera rotation during lock-on.
+1. The Sensor (`UOFATargetSensorComponent`): Attached to your Player Character or Camera, it detects the targets within range for locally controlled player pawns (a detection pass at a fixed interval), evaluates them, computes priority scores, and drives camera rotation during lock-on.
 2. The Target (`UOFATargetComponent`): Attached to enemies, NPCs, interactable props, or specific boss weak spots, it holds a `TargetSlot` referencing a shared `UOFATargetProfile`, manages its own 3D UI Widget, and forwards its lifecycle events to the profile's `Modifiers` (outline, sound, VFX…).
 
 ```mermaid
@@ -30,5 +30,5 @@ flowchart TD
 Every `UOFATargetComponent` transitions between three states, set by the sensors that see it. The state is stored once per target, not per sensor: with several sensors (split-screen), the last one to change it wins.
 
 * `Ignored`: The target is closer than its minimum range, beyond its maximum range, outside the required view angle, hidden by a wall (beyond its through-wall range, [`WallDetectionRangeRatio`](designer-guide-no-code/2.1-target-profile-uofatargetprofile.md#1-detection-rules-fofatargetdetectionsettings)), or deactivated.
-* `Detected`: The target is physically perceivable (`CanBeDetected` is true), but either another target currently has a higher score or `CanBeAccepted` returned false. With `bTargetOnly` enabled on the sensor, these targets stay `Ignored` instead.
+* `Detected`: The target is physically perceivable (`CanBeDetected` is true), but either another target currently has a higher score or `CanBeTargeted` returned false. With `bTargetOnly` enabled on the sensor, these targets stay `Ignored` instead.
 * `Targeted`: The target is the sensor's primary active focus (`CurrentTarget`), either because it won the automatic score evaluation (`BestTarget`) or because the camera is locked onto it (`LockedTarget`).
